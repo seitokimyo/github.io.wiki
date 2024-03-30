@@ -32,4 +32,4 @@ Un appunto per utilizzare markdown
 
 >[!NOTE] 
 > 
->This is a standard NOTE block.
+>Questa è una nota
